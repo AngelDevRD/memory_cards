@@ -1,3 +1,4 @@
+import 'package:angeldev_updater/updater_banner.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -66,6 +67,7 @@ class _MemoryCardsAppState extends ConsumerState<MemoryCardsApp> {
     return MaterialApp(
       title: 'Memory Cards',
       debugShowCheckedModeBanner: false,
+      builder: (context, child) => AngelDevUpdateBanner(appId: 'memory-cards', child: child!),
       theme: AppTheme.light,
       darkTheme: AppTheme.dark,
       themeMode: darkMode ? ThemeMode.dark : ThemeMode.light,
